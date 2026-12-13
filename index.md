@@ -119,9 +119,9 @@ layout: homepage
 
 ## Bio
 
-Prior to 2015, my research focused on pure mathematics and theoretical computer science, covering logic, foundations, game theory, and optimization. I subsequently pivoted to work exclusively on machine learning. Throughout my career, I have been fortunate to interact with leadership that supported new research directions and collaborate with exceptional engineers and researchers who made it possible to pursue these directions.
+I’m a Senior Staff Research Scientist at Google DeepMind. I work on training data and model evaluation for Gemini.
 
-Before joining Google in 2019, I worked on [reinforcement learning for theorem proving](https://proceedings.neurips.cc/paper/8098-reinforcement-learning-of-theorem-proving.pdf), [early deep RL scaling experiments with Intel](https://arxiv.org/abs/1801.02852), a [sim2real project with Volkswagen](./assets/files/sim2real_outdoor.pdf), and [model-based RL](https://arxiv.org/abs/1903.00374). At Google, I have contributed to [PaLM](https://arxiv.org/abs/2204.02311), [early program synthesis work with LLMs](https://arxiv.org/abs/2108.07732), [Scratchpad](https://arxiv.org/abs/2112.00114), and [Minerva](https://arxiv.org/abs/2206.14858). More recently, I worked on the [math-specialized model presented in the Gemini 1.5 report](https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf), [Big Sleep](https://googleprojectzero.blogspot.com/2024/10/from-naptime-to-big-sleep.html), [AlphaProof](https://www.nature.com/articles/s41586-025-09833-y), [AlphaProof Nexus](https://arxiv.org/abs/2605.22763), and all iterations of the main Gemini models. Leveraging Google’s infrastructure, I have conducted thousands of experiments and submitted over 1,300 changelists (CLs) to Google’s codebase—around 60% of them to the Gemini codebase.
+I came to machine learning in 2015 from logic, foundations, game theory, and optimization. Before joining Google in 2019, I worked on [reinforcement learning for theorem proving](https://proceedings.neurips.cc/paper/8098-reinforcement-learning-of-theorem-proving.pdf), [deep RL scaling experiments with Intel](https://arxiv.org/abs/1801.02852), [sim-to-real transfer with Volkswagen](./assets/files/sim2real_outdoor.pdf), and [model-based RL](https://arxiv.org/abs/1903.00374).
 
 ## Work Engagements
 
@@ -267,10 +267,10 @@ Before joining Google in 2019, I worked on [reinforcement learning for theorem p
 
 ## Open Source Contributions
 
-- **[Trax](https://github.com/google/trax)** — contributions to sequence modeling, training pipelines, and reasoning-focused components.  
-- **[Formal Putnam-like Benchmark](https://github.com/google-deepmind/formal-putnam-like)** — co-developer of an olympiad-level mathematical reasoning evaluation suite.  
-- **[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures)** — 26 merged pull requests as of July 2026, spanning formalizations in graph theory, combinatorics, probability, and set theory; among the repository’s top ten contributors by commit count.
-- **[Eval-Hub](https://github.com/google-deepmind/eval_hub)** — contributor to a unified evaluation framework for LLM reasoning, code generation, and multimodal tasks.  
+- **[Formal Conjectures](https://github.com/google-deepmind/formal-conjectures)** — contributed formalizations in graph theory, combinatorics, probability, and set theory.
+- **[Formal Putnam-like Benchmark](https://github.com/google-deepmind/formal-putnam-like)** — co-developer of an olympiad-level mathematical reasoning evaluation suite.
+- **[Eval-Hub](https://github.com/google-deepmind/eval_hub)** — contributor to a unified evaluation framework for LLM reasoning, code generation, and multimodal tasks.
+- **[Trax](https://github.com/google/trax)** — contributions to sequence modeling, training pipelines, and reasoning-focused components.
 
 </div>
 
